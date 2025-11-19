@@ -1,0 +1,32 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-create-block-gutenberg-counter {
+	border: 1px dotted #f00;
+}
+
+.counter-wrapper {
+	text-align: center;
+	font-size: 24px;
+	font-weight: bold;
+	padding: 50px;
+	background-color: #fff;
+	color: #f00eb7;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	gap: 16px;
+}
+button {
+	border: 1px solid gray;
+	padding: 4px 8px;
+	background-color: #ffff;
+	font-size: 18px;
+	cursor: pointer;
+	border-radius: 4px;
+	transition: background-color 0.3s ease;
+}
